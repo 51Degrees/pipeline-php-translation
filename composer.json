@@ -26,8 +26,8 @@
     "require":
     {
         "php": ">=8.0",
-        "51degrees/fiftyone.pipeline.core": "^4.5.208",
-        "51degrees/fiftyone.pipeline.engines": "4.*"
+        "51degrees/fiftyone.pipeline.core": "^4.6.2",
+        "51degrees/fiftyone.pipeline.engines": "^4.6.2"
     },
     "require-dev":
     {
